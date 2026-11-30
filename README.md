@@ -8,15 +8,15 @@ DevOps lab: a GitHub Pages site whose homepage updates automatically.
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 🔎 Created PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreview-6106869819)
-2. 📝 Committed to juinn/h1-h2-analysis in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/b565143f20113170856f3e0b441bbf7c1c06fb95)
-3. 🔎 Created PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreview-6102219004)
-4. 🔎 Updated PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreview-6102219004)
-5. 🗣 Commented on a review of PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreviewcomment-4730775577)
-6. 🗣 Commented on a review of PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreviewcomment-4730774446)
-7. 🗣 Commented on a review of PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreviewcomment-4730772723)
-8. 🗣 Commented on PR #25 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/25#issuecomment-7248656825)
-9. 🗣 Commented on PR #24 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/24#issuecomment-7248649480)
-10. 🔎 Dismissed review for PR #25 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/25#pullrequestreview-6060631731)
+1. 🔀 Merged PR #25 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/25)
+2. ❌ Closed issue #18 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/18)
+3. 🔀 Merged PR #24 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/24)
+4. 🔎 Created PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreview-6106869819)
+5. 📝 Committed to juinn/h1-h2-analysis in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/b565143f20113170856f3e0b441bbf7c1c06fb95)
+6. 🔎 Created PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreview-6102219004)
+7. 🔎 Updated PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreview-6102219004)
+8. 🗣 Commented on a review of PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreviewcomment-4730775577)
+9. 🗣 Commented on a review of PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreviewcomment-4730774446)
+10. 🗣 Commented on a review of PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreviewcomment-4730772723)
 <!--END_SECTION:activity-->
 _Last updated: 2026-11-30 13:45 (Taipei)_
