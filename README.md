@@ -8,15 +8,15 @@ DevOps lab: a GitHub Pages site whose homepage updates automatically.
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/952833c8831c34b68fa84682fe8b165139f3cdee)
-2. 📝 Committed to juinn/h1-h2-analysis in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/6401c37e9d48db91d18cccdf030430d45aeb75fd)
-3. 🔀 Merged PR #25 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/25)
-4. ❌ Closed issue #18 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/18)
-5. 🔀 Merged PR #24 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/24)
-6. 🔎 Created PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreview-6106869819)
-7. 📝 Committed to juinn/h1-h2-analysis in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/b565143f20113170856f3e0b441bbf7c1c06fb95)
-8. 🔎 Created PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreview-6102219004)
-9. 🔎 Updated PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreview-6102219004)
-10. 🗣 Commented on a review of PR #29 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/29#pullrequestreviewcomment-4730775577)
+1. 🆕 Opened issue #31 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/31)
+2. 🆕 Opened issue #30 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/30)
+3. 🆕 Opened issue #34 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/34)
+4. 🆕 Opened issue #32 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/32)
+5. 📥 Opened PR #35 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/35)
+6. 👤 Assigned issue #33 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/33)
+7. 👤 Assigned issue #34 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/34)
+8. 🏷️ Added a label to issue #34 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/34)
+9. 🏷️ Added a label to issue #34 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/34)
+10. 🏷️ Added a label to issue #33 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/33)
 <!--END_SECTION:activity-->
 _Last updated: 2026-12-02 22:48 (Taipei)_
